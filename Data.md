@@ -1,3 +1,12 @@
+# Sources
+Observations: frost.met.no 
+Relevant examples and codes:
+https://frost.met.no/examples2.html
+https://gitlab.met.no/joa/frosttools/-/tree/python3/getobs
+https://github.com/metno/havvarsel-data-driven-pred
+
+# Parameters
+
 | Bakkemålinger | Parametere                                                                                                                                | Hvor finnes dataene (lenker) | Lenker til dataressurser, script etc.                  | Rommlig dekning, kart/oversikter | Datadekning i tid, manglende dataperioder etc.                                    | Datakvalitet, kvalitetsflagg          | Kommentar                                                                                                                                                |
 | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- | ------------------------------------------------------ | -------------------------------- | --------------------------------------------------------------------------------- | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |               | Horisontal irradians (globalstråling, direkte stråling, diffus stråling)                                                                  |                              |                                                        |                                  |                                                                                   |                                       | Data finnes I MET’s database frost. Må bestemme hva vi ønsker å hente, utnytte eksisterende script, rutiner, konvertere data til standard format, NetCDF |
