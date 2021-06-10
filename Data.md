@@ -2,7 +2,7 @@
 **https://frost.met.no (observations)**  
 Relevant examples and codes:  
 https://frost.met.no/examples2.html  
-https://gitlab.met.no/joa/frosttools/-/tree/python3/getobs 
+https://gitlab.met.no/joa/frosttools/-/tree/python3/getobs  
 https://github.com/metno/havvarsel-data-driven-pred  
 
 # Parameters
